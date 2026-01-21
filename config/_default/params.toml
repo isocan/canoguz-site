@@ -14,5 +14,5 @@ colorScheme = "slate"
   showThemeAttribution = false
 
 mainSections = ["posts", "hobbies", "projects"]
-
+favicon = "favicon.ico"
 
