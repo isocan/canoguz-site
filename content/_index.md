@@ -60,8 +60,12 @@ DOI: <https://doi.org/10.1021/acscatal.5c04967>
 
 ## Competitions
 
-- **Kaggle · NeurIPS Open Polymer Prediction 2025** — **Team rank 219 / 2240** (bronze).  
-  Competition: <https://www.kaggle.com/competitions/neurips-open-polymer-prediction-2025>
+* **Kaggle · Catechol Benchmark Hackathon (NeurIPS 2025 DnB)** — **Rank 24 / 227**.
+  Leaderboard: [https://www.kaggle.com/competitions/catechol-benchmark-hackathon/leaderboard](https://www.kaggle.com/competitions/catechol-benchmark-hackathon/leaderboard)
+
+* **Kaggle · NeurIPS Open Polymer Prediction 2025** — **Team rank 219 / 2240** (bronze).
+  Competition: [https://www.kaggle.com/competitions/neurips-open-polymer-prediction-2025](https://www.kaggle.com/competitions/neurips-open-polymer-prediction-2025)
+
 
 ---
 

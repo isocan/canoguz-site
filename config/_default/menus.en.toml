@@ -29,6 +29,11 @@
   weight = 60
 
 [[main]]
+  name = "Quotes"
+  pageRef = "quotes"
+  weight = 60
+
+[[main]]
   name = "CV (PDF)"
   url = "/files/CV_Oguz.pdf"
   weight = 70
