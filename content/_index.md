@@ -53,7 +53,11 @@ I’m a **computational materials scientist and scientific ML researcher** build
 
 ---
 
-## Latest publication
+## Latest publications
+
+**Haldun Bucak, Ismail Can Oguz, Nabil Khossossi, Süleyman Er.**  
+*MatCollect, an automated materials curation and stability screening tool across multiple databases.* **Digital Discovery (2026).**  
+DOI: <https://doi.org/10.1039/D6DD00735J>
 
 **Ismail Can Oguz, Nabil Khossossi, Marco Brunacci, Haldun Bucak, Süleyman Er.**  
 *Machine Learning–Accelerated Discovery of Earth-Abundant Bimetallic Electrocatalysts for the Hydrogen Evolution Reaction.* **ACS Catalysis (2025).**  

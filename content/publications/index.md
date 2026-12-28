@@ -12,6 +12,12 @@ I keep this page short. For a complete, always-updated list, see:
 
 ---
 
+## 2026
+- Haldun Bucak, **Ismail Can Oguz**, Nabil Khossossi, Süleyman Er.  
+  **_MatCollect, an automated materials curation and stability screening tool across multiple databases_**.  
+  _Digital Discovery_ (2026), open access. **Published online:** 23 Dec 2026.  
+  DOI: https://doi.org/10.1039/D6DD00735J
+
 ## 2025
 - **Ismail Can Oguz**, Nabil Khossossi, Marco Brunacci, Haldun Bucak, Süleyman Er.  
   **_Machine Learning–Accelerated Discovery of Earth-Abundant Bimetallic Electrocatalysts for the Hydrogen Evolution Reaction_**.  
@@ -67,6 +73,10 @@ I keep this page short. For a complete, always-updated list, see:
 ---
 
 ## Manuscripts / in preparation
+- **Ismail Can Oguz**, Nathan Polese, Samuel Mesquita, Tom Thinel, Haiko Perrier de la Bathie, Süleyman Er.  
+  **_Multi-Fidelity Machine-Learning Screening of Bimetallic Oxygen Reduction Catalysts across MLIP–DFT Workflows_**.  
+  _(to be submitted)_ Code and data: https://github.com/isocan/ML-accelerated-ORR
+
 - **Ismail Can Oguz**, Marie-Laure Bocquet.  
   **_Adsorption Affinities of Organic Molecules on Graphene Oxide from Ab Initio Simulations in Implicit and Explicit Water Solvent_**.  
   _(to be submitted)_

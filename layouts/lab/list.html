@@ -1,0 +1,79 @@
+{{ define "main" }}
+{{/* Alloy surface lab. Menu, footer and dark mode come from the theme. Styles, code and data are in static/lab/. */}}
+{{ $v := "?v=2" }}
+<link rel="stylesheet" href="{{ "lab/lab.css" | relURL }}{{ $v }}">
+<div id="surface-lab">
+
+
+<section class="wrap top">
+  <div class="title"><h1>Which alloy could do platinum’s job?</h1>
+  <p>Making hydrogen needs a surface that holds an H atom neither too tightly nor too loosely. These are the 361 alloy surfaces that my co-authors and I relaxed with DFT. Pick one or two metals.</p></div>
+  <div class="pick">
+    <div>
+      <div class="bar"><label for="prop">Colour by</label><select id="prop"><option value="n">Number of surfaces</option><option value="best">Best index</option><option value="near">Share within 0.05 eV of the target</option><option value="g">Lowest surface energy</option></select><button id="clear" hidden>Clear metals</button></div>
+      <div id="table" role="group" aria-label="Periodic table"></div>
+      <p class="note" id="scale"></p>
+    </div>
+    <div class="found"><div class="bar"><b id="count"></b><span class="seg" role="group" aria-label="Send my choice to"><button data-slot="0" aria-pressed="true">to A</button><button data-slot="1" aria-pressed="false">to B</button></span></div><ol id="list"></ol></div>
+  </div>
+</section>
+
+<section class="band" id="compare">
+  <div class="wrap">
+    <div class="pair">
+      <figure><figcaption><i>A</i><span id="nameA"></span></figcaption><canvas id="viewA" tabindex="0" role="img" aria-label="Surface A in 3D"></canvas><p class="atoms" id="atomsA"></p></figure>
+      <figure><figcaption><i class="b">B</i><span id="nameB"></span></figcaption><canvas id="viewB" tabindex="0" role="img" aria-label="Surface B in 3D"></canvas><p class="atoms" id="atomsB"></p></figure>
+    </div>
+    <div class="bar views"><button data-view="side">Side view</button><button data-view="tilt">Tilted</button><button data-view="top">Top view</button><button id="spin" aria-pressed="false">Spin</button><span>Drag either surface. Both turn together.</span></div>
+    <div class="facts" id="facts"></div>
+  </div>
+</section>
+
+<section class="wrap" id="map">
+  <h2>The best surfaces sit low, in the middle</h2>
+  <p>Each dot is one surface. The shaded band is within 0.05 eV of the paper’s target energy, −0.27 eV. A low surface energy means a more stable surface. Click a dot to load it above.</p>
+  <div class="chart"><svg id="plot" role="group" aria-label="Hydrogen adsorption energy against surface energy"></svg><div id="tip" hidden></div></div>
+</section>
+
+<section class="tint" id="rank"><div class="wrap">
+  <h2>Your priorities change the winner</h2>
+  <p>The paper ranks surfaces by activity, stability and metal price. Move the weights and Python ranks all 361 again.</p>
+  <div class="lab"><div class="ctl">
+    <label for="wa">Activity <output id="oa"></output></label><input type="range" id="wa" min="0" max="1" step=".01" value=".33">
+    <label for="ws">Stability <output id="os"></output></label><input type="range" id="ws" min="0" max="1" step=".01" value=".33">
+    <label for="wc">Low price <output id="oc"></output></label><input type="range" id="wc" min="0" max="1" step=".01" value=".34">
+    <label class="check"><input type="checkbox" id="made"> Only bulk crystals that have been made</label>
+    <div class="go" data-model="rank"></div></div>
+    <div class="out"><ol id="ranking"></ol><p class="key"><i class="a"></i>activity <i class="s"></i>stability <i class="c"></i>low price</p></div></div>
+</div></section>
+
+<section class="wrap" id="predict">
+  <h2>Build a site and predict how strongly H sticks</h2>
+  <p>A small tree model, trained on the open data of the paper. Choose the alloy and the atoms that touch H.</p>
+  <div class="lab"><div class="ctl">
+    <div class="two"><div><label for="pa">Metal 1</label><select id="pa"></select></div><div><label for="pb">Metal 2</label><select id="pb"></select></div></div>
+    <label for="px">Metal 1 in the crystal <output id="ox"></output></label><input type="range" id="px" min=".05" max=".95" step=".05" value=".75">
+    <fieldset><legend>Atoms that touch H (tap to change)</legend><div id="touch"></div></fieldset>
+    <div class="go" data-model="predict"></div></div>
+    <div class="out"><p class="big" id="energy"></p><div class="ruler" id="ruler"></div><svg id="curve" role="img" aria-label="Predicted energy against composition"></svg><p class="note" id="trust"></p></div></div>
+</section>
+
+<section class="tint" id="monte"><div class="wrap">
+  <h2>Gas can rebuild a surface</h2>
+  <p>In vacuum, gold covers an Au–Pd crystal. Add carbon monoxide and palladium comes back up. I studied this in my PhD. This version is for teaching: the energies are round numbers, not the fitted ones of the paper.</p>
+  <div class="lab"><div class="ctl">
+    <label for="mt">Temperature <output id="ot"></output></label><input type="range" id="mt" min="300" max="900" step="10" value="450">
+    <label for="mp">CO pressure <output id="op"></output></label><input type="range" id="mp" min="-12" max="1" step=".5" value="-3">
+    <label for="mx">Pd in the crystal <output id="om"></output></label><input type="range" id="mx" min=".02" max=".6" step=".01" value=".25">
+    <div class="go" data-model="surface_mc"></div></div>
+    <div class="out grid"><canvas id="lattice" role="img" aria-label="Surface atoms, gold and palladium"></canvas><div><p class="big" id="pd"></p><dl id="mcfacts"></dl><button id="replay">Play again</button><p class="key"><i class="au"></i>Au <i class="pd"></i>Pd <i class="co"></i>Pd with CO</p></div></div></div>
+</div></section>
+
+<section class="wrap" id="work">
+  <h2>The work behind this page</h2>
+  <div class="threads" id="threads"></div>
+  <p class="note">Data: <a href="https://github.com/ergroup/EqV2-HER-Discovery">EqV2-HER-Discovery</a>, from Oguz, Khossossi, Brunacci, Bucak and Er, <a href="https://doi.org/10.1021/acscatal.5c04967">ACS Catal. 2025, 15, 19461</a>. Energies are RPBE DFT values of the relaxed slabs. Python runs with <a href="https://pyodide.org">Pyodide</a>. The idea of comparing files side by side on a periodic table comes from <a href="https://matterviz.org/elements/pseudopotentials">MatterViz</a>.</p>
+</section>
+</div>
+<script type="module" src="{{ "lab/lab.js" | relURL }}{{ $v }}"></script>
+{{ end }}

@@ -1,0 +1,4 @@
+<div class="pyrun"><pre><code>{{ trim .Inner "\n" }}</code></pre></div>
+{{- if not (.Page.Store.Get "pyrun") }}{{ .Page.Store.Set "pyrun" true }}
+<script type="module" src="{{ "lab/pyrun.js" | relURL }}"></script>
+{{- end }}
