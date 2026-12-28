@@ -23,9 +23,9 @@ I enjoy projects where the goal is *real* scientific progress: robust data, repr
 - **Communication:** publications, collaborative research, technical writing
 
 ## Contact
-- Email: **your.email@domain.com**
-- GitHub: **https://github.com/yourusername**
-- LinkedIn: **https://www.linkedin.com/in/yourhandle/**
+- Email: **i.c.oguz@differ.nl**
+- GitHub: **https://github.com/isocan**
+- LinkedIn: **https://www.linkedin.com/in/ismailcanoguz/**
 - ORCID: **https://orcid.org/0000-0002-8673-7219**
 
 

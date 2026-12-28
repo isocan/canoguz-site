@@ -5,3 +5,31 @@
   background-position: center center;
 }
 
+
+/* Homepage scene (static/home/scene.js) */
+body:has(.home-scene){overflow-x:clip}
+body:has(.home-scene) #menu-blur{background:rgb(255 255 255/.86)}.dark body:has(.home-scene) #menu-blur{background:rgb(30 41 59/.88)}
+.home-scene{--h:clamp(410px,33vw,440px);position:relative;width:100vw;height:var(--h);margin:-148px calc(50% - 50vw) 18px;overflow:hidden}
+.home-scene canvas{position:absolute;inset:0;width:100%;height:100%}
+.home-scene img{position:absolute;left:50%;top:calc(var(--h) - 284px);transform:translateX(-50%);margin:0;box-shadow:0 0 0 5px #fff,0 0 70px 26px #ffd9a2b0}
+.dark .home-scene img{box-shadow:0 0 0 4px #e8eefc,0 0 70px 22px #b9ccff4d}
+.home-scene a{position:absolute;top:82px;text-align:start;font-size:14px;line-height:1.35;color:#334155;text-decoration:none;padding:6px 0}
+.home-scene a b{display:block;font-size:17px;color:#0f172a}
+.home-scene a:hover b{text-decoration:underline;text-underline-offset:3px}
+.home-scene .scene-lab{left:max(24px,calc(50vw - 512px))}
+.home-scene .scene-life{right:max(24px,calc(50vw - 512px));text-align:end}
+.dark .home-scene a{color:#c3cede}.dark .home-scene a b{color:#fff}
+@media(max-width:767px){.home-scene{--h:350px}.home-scene img{width:112px;height:112px;top:calc(var(--h) - 252px);box-shadow:0 0 0 4px #fff,0 0 34px 12px #ffd9a2a0}.dark .home-scene img{box-shadow:0 0 0 3px #e8eefc,0 0 34px 12px #b9ccff40}.home-scene a{top:60px;font-size:14px}.home-scene a span{display:none}.home-scene a b{font-size:15px;padding:10px 0}}
+
+/* Menu: never break words. Tighter on small laptops, the menu button on tablets. */
+nav.md\:flex.md\:ml-12 a,.md\:ml-12 p{white-space:nowrap}
+@media(min-width:768px) and (max-width:1279px){.fixed>.max-w-7xl{padding-inline:24px}nav.md\:flex.md\:ml-12{column-gap:15px;margin-inline-start:20px}}
+
+/* Page backgrounds (static/home/backdrop.js) */
+.backdrop{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.backdrop-note{position:fixed;right:24px;bottom:24px;width:190px;padding:10px 12px;border-radius:10px;background:rgb(255 255 255/.88);font-size:13px;line-height:1.4;color:#475569;z-index:5}
+.backdrop-note.left{right:auto;left:24px}
+.backdrop-note:not(.left){bottom:88px}
+.backdrop-note button{display:block;font-size:13px;font-weight:600;color:#0f172a;text-decoration:underline;text-underline-offset:3px;padding:6px 0 2px;cursor:pointer}
+.backdrop-note.small{position:static;width:auto;padding:0;margin:0 0 20px;background:none}.backdrop-note.small span{display:none}.backdrop-note.small button{min-height:44px}
+.dark .backdrop-note{background:rgb(30 41 59/.88);color:#b8c4d6}.dark .backdrop-note button{color:#fff}
