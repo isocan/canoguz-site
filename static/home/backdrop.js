@@ -1,8 +1,8 @@
 // A quiet moving background for each page, and for each section of the homepage. It follows the mouse.
 // Which one goes where: PAGES (by address) and SECTIONS (by the words of the homepage headings).
 import { runner, mix } from './figures.js';
-const PAGES = { research: 'graph', publications: 'crystal', projects: 'landscape', posts: 'water', hobbies: 'shore', quotes: 'spotlight', about: 'orbital' };
-const SECTIONS = [[/open to roles/i, 'orbital'], [/what i do/i, 'graph'], [/projects/i, 'landscape'], [/publication/i, 'crystal'], [/competition/i, 'polymer'], [/tech/i, 'cluster']];
+const PAGES = { publications: 'crystal', projects: 'landscape', posts: 'water', hobbies: 'shore', quotes: 'spotlight', about: 'orbital' };
+const SECTIONS = [[/open to roles/i, 'orbital'], [/what i do/i, 'graph'], [/projects/i, 'landscape'], [/publication|latest/i, 'crystal'], [/competition/i, 'polymer'], [/tech/i, 'cluster']];
 const TEXT = {
   orbital: 'An electron cloud, drawn as a p orbital. It turns toward your mouse.', graph: 'A graph neural network. Atoms near your mouse send it messages.',
   landscape: 'An energy landscape. Your mouse makes a well and the dots roll into it.', crystal: 'A crystal. Your mouse sends waves through its atoms.',

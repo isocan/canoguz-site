@@ -33,3 +33,25 @@ nav.md\:flex.md\:ml-12 a,.md\:ml-12 p{white-space:nowrap}
 .backdrop-note button{display:block;font-size:13px;font-weight:600;color:#0f172a;text-decoration:underline;text-underline-offset:3px;padding:6px 0 2px;cursor:pointer}
 .backdrop-note.small{position:static;width:auto;padding:0;margin:0 0 20px;background:none}.backdrop-note.small span{display:none}.backdrop-note.small button{min-height:44px}
 .dark .backdrop-note{background:rgb(30 41 59/.88);color:#b8c4d6}.dark .backdrop-note button{color:#fff}
+
+/* Research page (static/home/research.js) and the Latest list */
+body:has(#research-page){overflow-x:clip}
+#research-page{width:min(1180px,100vw - 48px);margin-inline:calc(50% - min(1180px,100vw - 48px)/2)}
+#research-page header{max-width:760px;padding-top:4vh}
+#research-page h1{font-size:clamp(40px,5.4vw,68px);line-height:1.05;font-weight:800;letter-spacing:-.03em;margin:0 0 16px;color:#0f172a}
+#research-page header p{font-size:clamp(19px,1.8vw,24px);line-height:1.45;color:#334155}
+#research-page section{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:94vh}
+#research-page section:nth-of-type(even) .pic{order:2}#research-page section:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+#research-page .pic{height:min(74vh,600px)}
+#research-page h2{font-size:clamp(28px,3vw,40px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:0 0 14px;color:#0f172a;text-wrap:balance}
+#research-page .words p{font-size:18px;line-height:1.5;color:#334155;margin:0}#research-page .words>p{font-size:clamp(18px,1.6vw,21px)}
+.pic-button{margin:20px 0 8px;min-height:44px;padding:0 18px;border-radius:8px;background:#b34d17;color:#fff;font-weight:600;cursor:pointer}.pic-button:hover{background:#93400f}
+#research-page summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:#0f172a}#research-page summary::before{content:"+";width:22px;font-size:22px;font-weight:500}#research-page details[open] summary::before{content:"−"}
+#research-page .words ul{list-style:none;margin:10px 0 0;padding:0}#research-page .words li a{display:inline-block;padding:6px 0;color:#93400f;text-decoration:underline;text-underline-offset:3px}
+#research-page .rest{max-width:65ch;margin:6vh auto 0;padding:32px clamp(0px,3vw,40px);border-radius:14px;background:rgb(255 255 255/.86)}#research-page .rest h2{font-size:28px}
+.backdrop-note.research-note{align-self:flex-start}@media(min-width:768px){.backdrop-note.research-note{position:fixed;left:24px;bottom:12px;margin:0;padding:0 12px;background:rgb(255 255 255/.88)}.dark .backdrop-note.research-note{background:rgb(30 41 59/.88)}}
+.dark #research-page :is(h1,h2,summary){color:#fff}.dark #research-page :is(header p,.words p){color:#c8d2e1}.dark #research-page .words li a{color:#f5a878}.dark #research-page .rest{background:rgb(30 41 59/.86)}.dark .pic-button{background:#f0935a;color:#1b1008}
+body:has(#research-page) #menu-blur{background:rgb(255 255 255/.88)}.dark body:has(#research-page) #menu-blur{background:rgb(30 41 59/.9)}
+.latest{text-align:start;margin:8px 0 28px}.latest>div{display:grid;grid-template-columns:56px minmax(0,1fr) 132px;gap:14px;padding:12px 0;border-top:1px solid #64748b40;line-height:1.4}.latest span,.latest em{font-size:14px;font-style:normal;color:#64748b;padding-top:2px}.latest em{text-align:end}.latest a{font-weight:600;color:#0f172a;text-decoration:underline;text-decoration-color:#64748b80;text-underline-offset:3px}.latest a:hover{text-decoration-color:currentColor}.latest p{border-top:1px solid #64748b40;padding-top:12px;margin:0;display:flex;gap:22px}
+.dark .latest a{color:#fff}.dark .latest :is(span,em){color:#a9b5c7}
+@media(max-width:767px){#research-page section,#research-page section:nth-of-type(even){grid-template-columns:minmax(0,1fr);min-height:0;padding:28px 0 56px;gap:18px}#research-page section:nth-of-type(even) .pic{order:0}#research-page .pic{height:min(94vw,56vh)}.latest>div{grid-template-columns:52px minmax(0,1fr)}.latest em{grid-column:2;text-align:start;padding:0}}

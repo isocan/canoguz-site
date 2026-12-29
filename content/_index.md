@@ -7,6 +7,10 @@ description: "Computational Materials Scientist & Scientific ML Researcher — A
 
 I’m a **computational materials scientist and scientific ML researcher** building reproducible workflows that connect **machine learning, atomistic simulation, and density-functional theory**. I’m currently a researcher at [DIFFER — Dutch Institute for Fundamental Energy Research](https://www.differ.nl/) in Eindhoven, where I work on data-driven materials discovery, foundation interatomic potentials, and multi-fidelity screening for electrocatalysis.
 
+## Latest
+
+{{< latest >}}
+
 ### Quick links
 - **CV (PDF):** [Download](/files/cv_oguz.pdf)
 - **Google Scholar:** <https://scholar.google.com/citations?hl=tr&user=VFi3h0sAAAAJ>
@@ -53,17 +57,6 @@ I’m a **computational materials scientist and scientific ML researcher** build
 
 ---
 
-## Latest publications
-
-**Haldun Bucak, Ismail Can Oguz, Nabil Khossossi, Süleyman Er.**  
-*MatCollect, an automated materials curation and stability screening tool across multiple databases.* **Digital Discovery (2026).**  
-DOI: <https://doi.org/10.1039/D6DD00735J>
-
-**Ismail Can Oguz, Nabil Khossossi, Marco Brunacci, Haldun Bucak, Süleyman Er.**  
-*Machine Learning–Accelerated Discovery of Earth-Abundant Bimetallic Electrocatalysts for the Hydrogen Evolution Reaction.* **ACS Catalysis (2025).**  
-DOI: <https://doi.org/10.1021/acscatal.5c04967>
-
----
 
 ## Competitions
 

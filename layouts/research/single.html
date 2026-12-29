@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{/* Research page. Words: content/research/index.md. Pictures: static/home/research.js. */}}
+<article id="research-page">
+  <header><h1>{{ .Title }}</h1><p>{{ .Params.lead | markdownify }}</p></header>
+  {{ range $i, $t := .Params.topics }}
+  <section>
+    <div class="pic" role="img" aria-label="{{ $t.picture }}"></div>
+    <div class="words">
+      <h2>{{ $t.title }}</h2>
+      <p>{{ $t.text }}</p>
+      <button type="button" class="pic-button" data-first="{{ index $t.button 0 }}" data-second="{{ index $t.button 1 }}">{{ index $t.button 0 }}</button>
+      <details><summary>Read more</summary>{{ $t.more | markdownify }}
+        <ul>{{ range $t.links }}<li><a href="{{ if hasPrefix .url "/" }}{{ .url | relURL }}{{ else }}{{ .url }}{{ end }}">{{ .name }}</a></li>{{ end }}</ul></details>
+    </div>
+  </section>
+  {{ end }}
+  <div class="rest prose dark:prose-invert">{{ .Content }}</div>
+</article>
+<script type="module" src="{{ "home/research.js" | relURL }}?v=1"></script>
+{{ end }}

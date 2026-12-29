@@ -1,0 +1,3 @@
+<div class="latest not-prose">{{ range site.Data.latest }}
+<div><span>{{ .kind }}</span><a href="{{ if hasPrefix .url "/" }}{{ .url | relURL }}{{ else }}{{ .url }}{{ end }}">{{ .name }}</a><em>{{ .where }}</em></div>{{ end }}
+<p><a href="{{ "publications/" | relURL }}">All publications</a> <a href="{{ "posts/" | relURL }}">Blog</a></p></div>

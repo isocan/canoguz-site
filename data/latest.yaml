@@ -1,0 +1,6 @@
+# The "Latest" list on the homepage. Newest first. Keep it to about five.
+- { kind: "Paper", name: "MatCollect, an automated materials curation and stability screening tool across multiple databases", url: "https://doi.org/10.1039/D6DD00735J", where: "Digital Discovery, 2026" }
+- { kind: "Tool", name: "Alloy Surface Lab: 361 surfaces in 3D, with Python in the browser", url: "/lab/", where: "2026" }
+- { kind: "Code", name: "Multi-fidelity screening of oxygen reduction catalysts, code and data", url: "https://github.com/isocan/ML-accelerated-ORR", where: "Paper to be submitted" }
+- { kind: "Post", name: "Benchmarking GNoME, NequIP, and Allegro for Au–Pd Formation Energies", url: "/posts/aupd-formation-energy-benchmark/", where: "July 2026" }
+- { kind: "Paper", name: "Machine Learning–Accelerated Discovery of Earth-Abundant Bimetallic Electrocatalysts for the Hydrogen Evolution Reaction", url: "https://doi.org/10.1021/acscatal.5c04967", where: "ACS Catalysis, 2025" }
